@@ -42,3 +42,26 @@ v3.1 PLAY & DISCOVER
 - Five bottom tabs, language/interest onboarding, daily culture challenge, TTUBI emoji mascot, XP-derived coins, three virtual outfits, free daily gift, 55-item collection, virtual treasure clues, journey text copy.
 - Three new mini games (bibimbap recipe, Hangul matching, hanok assembly) plus existing solo Yutnori. First-win awards only. Existing content remains accessible via submenus. Same localStorage key; data stays on the same browser/origin. No server, real treasure or purchase verification. Date uses device local date. No real-money items.
 - Existing map provider configuration and approximate offline map retained. New treasure clues are not GPS pins. Actual mobile browser and map API tests not performed. Original culture content retained; not expanded to target counts.
+
+v3.2 — Six new cultural mini-games, local photo check-in, asynchronous friend quests.
+Play > New Korean games: Dalgona outline, Gonggi memory, Tuho angle/power,
+original visual rhythm, Hanbok color matching, Jegichagi timing. Simplified games.
+Explore > Photo check-in: choose public site, select a photo, save preview.
+Images are resized to max 720px and re-encoded JPEG (no original EXIF retained).
+Maximum five photos, one per site; stored separately in browser localStorage.
+Photos are self-reported and not proof of location, identity or authenticity.
+Avoid faces/private information; do not photograph where prohibited. Delete anytime.
+Explore > Friends quest: create team, share 10-character team code, friend joins.
+Both finish Bibimbap, Hangeul match and Dalgona; exchange progress codes manually.
+Import friend code, then claim once per device profile. No server, live multiplayer,
+trusted verification or automatic synchronization. Codes can be modified.
+Existing save key unchanged; browser storage is per origin. Photo records are not
+included in the old JSON export and may be lost if browser data is cleared.
+Tested JS syntax, mocked state transitions (all six games, replay reward, team
+import/claim, photo save/delete), ZIP integrity. No actual device/camera test.
+
+
+v3.3: Memory matching (8/12/16 cards), culture bingo (two lines), photo bingo (one line, local self-reported photos). First win 100 XP each. Photo bingo images are compressed and stored in the existing local save; no server validation.
+
+
+v3.4: Six brain games, first win rewards, existing storage retained. Wordle uses selectable Korean words, not typed guesses. Hidden objects uses a symbol garden. Palace puzzle uses original SVG illustration.
