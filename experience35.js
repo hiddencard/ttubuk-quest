@@ -1,5 +1,5 @@
 // TTUBUK v3.5: localized experience cards, 3 missions per experience.
-// Fields: icon, category, titles (KO/EN/JA/ZH), sample place, minutes, budget band ceiling KRW, Commons search, mini game, three ordered actions (localized).
+// Fields: icon, category, titles (KO/EN/JA/ZH), sample place, minutes, budget band ceiling KRW, experience search keywords, mini game, three ordered actions (localized).
 const EX35=[
 ['👘',0,'한복 체험|Wear a Hanbok|韓服体験|韩服体验','경복궁|Gyeongbokgung|景福宮|景福宫',120,50000,'Hanbok Gyeongbokgung tourists','dress','한복 색상 고르기|Choose hanbok colors|韓服の色を選ぶ|选择韩服颜色','옷의 크기와 착용법 확인|Check fit and how to wear it|サイズと着方を確認|确认尺寸与穿法','궁궐 관람과 반납|Visit the palace and return the outfit|宮殿を見学して返却|参观宫殿并归还'],
 ['🏠',0,'한옥 숙박|Stay in a Hanok|韓屋宿泊|韩屋住宿','북촌|Bukchon|北村|北村',720,150000,'Bukchon Hanok Village interior','build','숙소 규칙 확인|Check house rules|宿の規則を確認|确认住宿规则','신발을 벗고 방에 들어가기|Remove shoes before entering|靴を脱いで入室|脱鞋入室','온돌방에서 휴식|Relax in an ondol room|オンドル部屋で休む|在地暖房休息'],
