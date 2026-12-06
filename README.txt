@@ -65,3 +65,6 @@ v3.3: Memory matching (8/12/16 cards), culture bingo (two lines), photo bingo (o
 
 
 v3.4: Six brain games, first win rewards, existing storage retained. Wordle uses selectable Korean words, not typed guesses. Hidden objects uses a symbol garden. Palace puzzle uses original SVG illustration.
+
+v3.5 EXPERIENCE KOREA
+30 experience cards, 90 missions (20 XP each), 10 thematic journeys (50 XP each), experience passport, budget/time/category filter, mystery experience, local visit photo uploads, map and tourism links. Prior 19 mini games and state key retained. Photos are queried live from Wikimedia Commons, with creator/license/source link; no photo bundled. Search matches and external connectivity must be reviewed before public launch. Offline fallback icons. Estimates are not prices or live availability. No actual partnerships or booking. Photos are self-reported; browser storage quota applies. Browser launch was blocked in build environment; syntax and data checks only.
